@@ -975,7 +975,7 @@ document.addEventListener('DOMContentLoaded', () => {
         img.id = 'dialogImg';
         img.src = trigger.dataset.flyerImg;
         img.alt = trigger.dataset.flyerTitle || "Flyer Rolo's Ampliado";
-        img.style.cssText = 'width: 100%; border-radius: 14px; border: 2.5px solid var(--nb-black); display: block;';
+        img.style.cssText = 'width: 100%; border-radius: 14px; border: 2.5px solid var(--espresso); display: block;';
         dialogImgSlot.replaceChildren(img);
       }
       if (dialogTitle) dialogTitle.textContent = trigger.dataset.flyerTitle;

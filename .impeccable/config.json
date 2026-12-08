@@ -20,6 +20,66 @@
         ],
         "createdAt": "2026-11-23T21:26:01.658Z",
         "reason": "false positive: sections use inner .container or clamp() horizontal padding"
+      },
+      {
+        "rule": "overused-font",
+        "value": "plus jakarta sans",
+        "createdAt": "2026-12-08T21:29:56.669Z",
+        "reason": "agent: incumbent body face documented in DESIGN.md; brief does not change typography"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-08T22:01:39.719Z",
+        "reason": "agent: Crema Hueso #FFF6E5 is an official brand color in the user's flyer document"
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-08T22:01:39.805Z",
+        "reason": "user brief: studio cyclorama gradient on the mustard hero, not a dark page"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-08T22:01:39.895Z",
+        "reason": "agent: false positive, offset shadows on mustard and metal surfaces, not a glow on a dark page"
+      },
+      {
+        "rule": "hard-offset-shadow",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-08T22:01:45.952Z",
+        "reason": "agent: hard offset shadows are the documented press language in DESIGN.md"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-08T22:01:46.043Z",
+        "reason": "user brief: subtle horizontal brushed-metal texture via repeating-linear-gradient"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-08T22:11:35.464Z",
+        "reason": "agent: false positive, the only remaining match is the mobile quantity stepper control (.m-inline-stepper), confirmed by removing its border"
       }
     ]
   }

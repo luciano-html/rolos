@@ -9,13 +9,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Plus+Jakarta+Sans:wght@600;700;800;900&family=Righteous&display=swap" rel="stylesheet">
   <style>
     :root {
-      --terracotta: #9C3826;
-      --terracotta-dark: #6E2214;
-      --espresso: #261712;
-      --mustard: #E89C25;
-      --mustard-light: #F7C154;
-      --cream-bg: #F7EBD5;
-      --cream-light: #FFF9ED;
+      --terracotta: #A83F0C;
+      --terracotta-dark: #7B4B34;
+      --espresso: #2B140C;
+      --mustard: #DF9E23;
+      --mustard-light: #F0BE25;
+      --cream-bg: #F3C230;
+      --cream-light: #FFF6E5;
     }
 
     * {
@@ -25,7 +25,7 @@
     }
 
     body {
-      background: #1a1412;
+      background: #101010;
       font-family: 'Plus Jakarta Sans', sans-serif;
       display: flex;
       flex-direction: column;
@@ -37,7 +37,7 @@
     }
 
     .toolbar {
-      background: #2d221e;
+      background: #2B140C;
       color: var(--cream-light);
       padding: 0.85rem 1.5rem;
       border-radius: 999px;
@@ -60,10 +60,8 @@
       width: 1000px;
       height: 1000px;
       background-color: var(--cream-bg);
-      background-image: 
-        radial-gradient(rgba(156, 56, 38, 0.07) 1.5px, transparent 1.5px),
-        radial-gradient(circle at 50% 35%, rgba(255, 253, 245, 0.9) 0%, rgba(240, 222, 192, 0.85) 100%);
-      background-size: 16px 16px, 100% 100%;
+      background-image: url("assets/img/trama-rolos.svg"), linear-gradient(180deg, #F3C230 0%, #F0BE25 45%, #DF9E23 100%);
+      background-size: 220px, 100% 100%;
       position: relative;
       overflow: hidden;
       border: 6px solid var(--espresso);
@@ -96,16 +94,14 @@
     }
 
     .header-logo img {
-      height: 122px;
+      height: 150px;
       width: auto;
-      object-fit: contain;
-      mix-blend-mode: multiply;
-      filter: contrast(1.08) brightness(1.03);
+      filter: drop-shadow(-6px 9px 8px rgba(122, 70, 5, 0.42));
     }
 
     /* 2. CINTA NARANJA DE LANZAMIENTO */
     .promo-ribbon {
-      background: linear-gradient(90deg, #C84B24 0%, #DF6328 50%, #C84B24 100%);
+      background: linear-gradient(180deg, #9D5737 0%, #974B28 70%, #9C4318 100%);
       border-top: 4px solid var(--espresso);
       border-bottom: 4px solid var(--espresso);
       padding: 13px 24px;
@@ -135,7 +131,7 @@
     }
 
     .pricing-box {
-      background: linear-gradient(180deg, var(--mustard-light) 0%, var(--mustard) 100%);
+      background: var(--espresso);
       border: 4px solid var(--espresso);
       border-radius: 22px;
       box-shadow: 8px 8px 0 var(--espresso);
@@ -161,16 +157,15 @@
       top: 10%;
       height: 80%;
       width: 3px;
-      background: var(--espresso);
+      background: #E7A84E;
       border-radius: 2px;
-      opacity: 0.45;
+      opacity: 0.7;
     }
 
     .qty-label {
       font-family: 'Bowlby One SC', cursive;
       font-size: 1.95rem;
-      color: var(--espresso);
-      text-shadow: 0 2px 0 rgba(255, 249, 237, 0.6);
+      color: var(--cream-light);
       line-height: 1.05;
       margin-bottom: 6px;
     }
@@ -198,7 +193,7 @@
     .old-price {
       font-family: 'Bowlby One SC', cursive;
       font-size: 1.95rem;
-      color: #7A2E21;
+      color: var(--espresso);
       position: relative;
       display: inline-block;
       margin: 0 auto;
@@ -210,8 +205,8 @@
       left: -6%;
       right: -6%;
       top: 50%;
-      height: 5px;
-      background: #D92323;
+      height: 3px;
+      background: #A83F0C;
       border: 1px solid var(--espresso);
       transform: rotate(-8deg);
       border-radius: 4px;
@@ -266,7 +261,7 @@
 
     .schedule-card {
       width: 100%;
-      background: #4A2518;
+      background: var(--espresso);
       border: 4px solid var(--espresso);
       border-radius: 24px;
       box-shadow: 8px 8px 0 var(--espresso);
@@ -312,20 +307,12 @@
       pointer-events: none;
     }
 
-    .mascot-bubble {
-      background: #FFFFFF;
-      border: 3.5px solid var(--espresso);
-      border-radius: 26px;
-      padding: 10px 10px 6px;
-      box-shadow: 7px 7px 0 var(--espresso);
-      transform: rotate(-2deg);
-    }
-
     .mascot-bubble img {
-      width: 100%;
-      height: auto;
+      height: 292px;
+      width: auto;
       display: block;
-      border-radius: 18px;
+      margin: -14px auto -26px;
+      filter: drop-shadow(-12px 10px 14px rgba(122, 70, 5, 0.4));
     }
 
     /* 6. CIERRE SLOGAN */
@@ -367,7 +354,7 @@
   <div class="flyer-canvas" contenteditable="true" spellcheck="false">
     <!-- 1. Logo original arqueado -->
     <div class="header-logo">
-      <img src="assets/img/titulo_rolos.jpg" alt="ROLO'S">
+      <img src="assets/img/rolos-wordmark.webp" alt="ROLO'S">
     </div>
 
     <!-- 2. Cinta de lanzamiento -->
@@ -423,7 +410,7 @@
 
       <div class="mascot-wrapper">
         <div class="mascot-bubble">
-          <img src="assets/img/rolo_clasico.jpg" alt="Mascota Rolo">
+          <img src="assets/img/rolo-3d.webp" alt="Mascota Rolo">
         </div>
       </div>
     </div>

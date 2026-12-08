@@ -41,16 +41,16 @@ Permitir a los clientes conocer la propuesta **"Fast Good"** de Rolo's (almuerzo
   - Descuentos por volumen sobre base `$6.000`: Pack x3 *"Trío de Turno"* `= $16.500` (`$5.500 c/u`, antes `$18.000`), Pack x5 *"Semana Resuelta"* `= $25.000` (`$5.000 c/u`, antes `$30.000`).
   - Regla comercial de tope mayorista del Plan de Negocio: para pedidos mayores a 10 unidades, tope de 3 promos de Pack x5 y 3 promos de Pack x3 (compra unitaria sin límite).
 - **Seguridad de regeneración**: Destacar siempre *"Cero aluminio en el microondas"* (retirar el aluminio antes de calentar en microondas; en sartén, horno, airfryer o tostadora sí conserva el aluminio).
-- **Comportamiento preservado**: indicadores de tramo automáticos no clickeables, selectores `+`/`−` con animación flotante `+1`/`-1`, visor dinámico de mascota (individual o `.is-duo` al combinar sabores), aviso inteligente de ahorro, header único sticky con sub-barra de vista secundaria (`#viewSubbar`) y cortina roja de transición full-screen con el logo `ROLO'S`.
+- **Comportamiento preservado**: indicadores de tramo automáticos no clickeables, selectores `+`/`−` con animación flotante `+1`/`-1`, visor dinámico de mascota (individual o `.is-duo` al combinar sabores), aviso inteligente de ahorro, header único sticky con sub-barra de vista secundaria (`#viewSubbar`) y cortina de transición full-screen en naranja quemado con el nombre `ROLO'S`.
 - **Editor auxiliar de campaña**: `flyer-octubre.html` (lienzo editable 1080×1080 para capturas de difusión).
 
 ## Brand Commitments
 
 - **Nombre y eslóganes oficiales**: `Rolo's` — *"Rolo's que resuelve"*, *"Cocinar o descansar: el debate ya no existe"*, *"Tu descanso no se negocia"*, *"Guardá la esponja: hoy los platos quedan de adorno"*, *"Te segundeamos el turno de hoy (y el de mañana también)"*.
-- **Identidad visual web vinculante**: Mix entre Retro Diner estilo Bitesized en Desktop (`>= 768px`) y Neo-Brutalismo táctil en Mobile (`< 768px`), con paleta crema diner, rojo diner, verde oscuro, amarillo/cian/lima neo-brutalistas y bordes negros marcados (`#121212`).
+- **Identidad visual web vinculante**: paleta de marca cálida (espresso, naranja quemado, terracota, oro, mostaza y crema hueso), header y franja en metal satinado, hero de estudio mostaza con la trama de corona y «R», y mecánica neo-brutalista (contornos y sombras duras en espresso) en los controles de compra. El detalle está en `DESIGN.md`.
 - **Identidad de marca matriz (Plan de Negocio)**: Dos variantes del personaje (2D animado para etiquetas/packaging y 3D realista para perfiles digitales/web) y logotipo/app-icon `R` coronada en textura metalizada **Terracota Tostado (`#B57A5B`)** y **Naranja Quemado (`#A83F0C`)** sobre fondo **Dorado Mostaza (`#DF9E23`)**.
-- **Activos propios obligatorios**: Mascotas ilustradas (`assets/img/rolo_clasico.jpg`, `assets/img/rolo_pollo.jpg`), logo (`assets/img/logo_mascot.jpg`, `assets/img/titulo_rolos.jpg`), versión PNG recortada (`F:\Proyectos\rolos\documentacion\rolosvg.png`) y colección de 4 afiches retro 1970s (`flyer_octubre_v1_protagonista.jpg`, `flyer_relax.jpg`, `flyer_freezer.jpg`, `flyer_delivery.jpg`).
-- **Transición de marca**: Cortina roja a pantalla completa (`.rolos-page-curtain`) con logo centrado al cambiar de vista.
+- **Activos propios obligatorios**: logotipo 3D (`assets/img/rolos-wordmark.webp`), emblema «R» coronada (`assets/img/rolos-icono.png`), Rolo hiperrealista (`assets/img/rolo-3d.webp`), trama (`assets/img/trama-rolos.svg`), mascotas ilustradas (`assets/img/rolo_clasico.jpg`, `assets/img/rolo_pollo.jpg`) y colección de 4 afiches (`flyer_octubre_packs.jpg`, `flyer_relax.jpg`, `flyer_freezer.jpg`, `flyer_delivery.jpg`).
+- **Transición de marca**: Cortina naranja quemado a pantalla completa (`.rolos-page-curtain`) con logo centrado al cambiar de vista.
 
 ## Evidence on Hand
 
@@ -68,7 +68,7 @@ Permitir a los clientes conocer la propuesta **"Fast Good"** de Rolo's (almuerzo
 2. **Claridad antes que adorno**: El cliente debe entender en segundos qué es un Rolo (340g, 3 minutos), cuánto ahorra en pack y cuándo lo recibe.
 3. **Cero fricción hasta WhatsApp**: Sin registro, sin buscadores innecesarios ni ruido de red social; elegir cantidades, completar nombre/zona y enviar.
 4. **Transparencia del lote semanal**: Las fechas de reserva (Mar/Mié), entrega (Viernes) y el cierre del lote siempre visibles junto al resumen de compra.
-5. **Personalidad lúdica con disciplina técnica**: El carácter retro diner y neo-brutalista nunca compromete el contraste, los objetivos táctiles ni la accesibilidad por teclado.
+5. **Personalidad lúdica con disciplina técnica**: El carácter de estudio y neo-brutalista nunca compromete el contraste, los objetivos táctiles ni la accesibilidad por teclado.
 
 ## Accessibility & Inclusion
 

@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261118-2">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261208-2">
 </head>
 <body>
   <a href="#appViews" class="skip-link">Saltar al contenido</a>
@@ -41,8 +41,7 @@
       </ul>
 
       <a href="#inicio" class="diner-brand-logo" data-view-target="inicio">
-        <img src="assets/img/rolo_clasico.jpg" alt="Rolo's Mascota">
-        <span class="diner-brand-text">rolo's</span>
+        <img src="assets/img/rolos-icono.png" alt="Rolo\'s, inicio" width="240" height="240">
       </a>
 
       <ul class="diner-nav-group">
@@ -77,6 +76,7 @@
     <section class="diner-hero-stage">
       <!-- 1. Encabezado principal -->
       <div class="hero-head-block view-stagger-1">
+        <img class="hero-wordmark" src="assets/img/rolos-wordmark.webp" alt="Rolo's" width="1047" height="354">
         <h1 class="bitesized-headline hero-title-compact">
           ROLLS CASEROS DE 340G,<br>
           LISTOS EN 3 MINUTOS.
@@ -95,11 +95,14 @@
           <i class="fas fa-arrow-right" aria-hidden="true"></i>
         </button>
       </div>
+
+      <div class="hero-rolo">
+        <img src="assets/img/rolo-3d.webp" alt="Rolo, el personaje de la marca, haciendo la seña de OK" width="806" height="1080">
+      </div>
     </section>
 
-    <!-- Franja Diner 70s Tipográfica de Cierre -->
+    <!-- Franja metálica de cierre -->
     <div class="diner-hero-ribbon" aria-hidden="true">
-      <div class="ribbon-stripes-70s"></div>
       <div class="ribbon-feature-bar">
         <span>340G REALES</span>
         <span class="ribbon-star">✦</span>
@@ -239,7 +242,7 @@
         <!-- Resumen Ticket -->
         <div class="counter-ticket-summary">
           <div>
-            <strong style="font-size: 0.88rem; display: block;" id="desktopTicketTitle">SIN ROLO SELECCIONADO</strong>
+            <strong style="font-size: 0.85rem; display: block;" id="desktopTicketTitle">SIN ROLO SELECCIONADO</strong>
             <span class="ticket-items-text" id="desktopTicketItems">Elegí al menos 1 Rolo</span>
           </div>
           <div class="ticket-price-box">
@@ -306,11 +309,11 @@
             </div>
           </div>
 
-          <button type="submit" class="nb-btn nb-btn-red" id="dSubmitBtn" style="width: 100%; font-size: 0.98rem;">
+          <button type="submit" class="nb-btn nb-btn-red" id="dSubmitBtn" style="width: 100%; font-size: 0.94rem;">
             <i class="fab fa-whatsapp" style="font-size: 1.25rem;"></i>
             <span id="dSubmitLabel">ENVIAR PEDIDO ($0)</span>
           </button>
-          <p id="dFormStatus" role="status" aria-live="polite" style="font-size: 0.78rem; font-weight: 800; color: var(--diner-green); text-align: center; margin-top: 0.45rem;"></p>
+          <p id="dFormStatus" role="status" aria-live="polite" style="font-size: 0.78rem; font-weight: 800; color: var(--cacao); text-align: center; margin-top: 0.45rem;"></p>
         </form>
       </aside>
 
@@ -336,7 +339,7 @@
                   <span class="sepidy-handle-pill" id="mCartBadgeHandle">0 Rolo(s) cargados</span>
                 </div>
               </div>
-              <button type="button" class="sepidy-edit-dot" id="mBtnClearCart" aria-label="Reiniciar orden" style="background: #FFF;">
+              <button type="button" class="sepidy-edit-dot" id="mBtnClearCart" aria-label="Reiniciar orden" style="background: var(--papel);">
                 <i class="fas fa-redo-alt" aria-hidden="true"></i>
               </button>
             </div>
@@ -481,11 +484,11 @@
                   </div>
                 </fieldset>
 
-                <button type="submit" class="nb-btn nb-btn-red" id="mSubmitBtn" style="width: 100%; font-size: 0.92rem;">
-                  <i class="fab fa-whatsapp" style="font-size: 1.2rem;" aria-hidden="true"></i>
+                <button type="submit" class="nb-btn nb-btn-red" id="mSubmitBtn" style="width: 100%; font-size: 0.94rem;">
+                  <i class="fab fa-whatsapp" style="font-size: 1.25rem;" aria-hidden="true"></i>
                   <span id="mSubmitLabel">ENVIAR POR WHATSAPP ($0)</span>
                 </button>
-                <p id="mFormStatus" role="status" aria-live="polite" style="font-size: 0.78rem; font-weight: 800; color: var(--diner-green); text-align: center; margin-top: 0.45rem;"></p>
+                <p id="mFormStatus" role="status" aria-live="polite" style="font-size: 0.78rem; font-weight: 800; color: var(--cacao); text-align: center; margin-top: 0.45rem;"></p>
               </form>
             </div>
           </div>
@@ -533,7 +536,7 @@
               </div>
             </div>
 
-            <p style="font-size: 0.9rem; font-weight: 700; color: var(--nb-black); line-height: 1.48; margin-bottom: 0.55rem;" id="mShowcaseIngredients">
+            <p style="font-size: 0.94rem; font-weight: 700; color: var(--espresso); line-height: 1.48; margin-bottom: 0.55rem;" id="mShowcaseIngredients">
               <strong>Ingredientes (340g):</strong> 60% cerdo magro braseado + 40% cebolla caramelizada ahumada + 30g queso cremoso.
             </p>
 
@@ -620,10 +623,10 @@
        ======================================================================== -->
   <section class="app-view" id="view-afiches" data-view="afiches" tabindex="-1" aria-label="Afiches de Rolo's" hidden>
 
-  <section class="nb-info-section" id="galeria-retro" style="background: var(--diner-cream-light);">
+  <section class="nb-info-section" id="galeria-retro" style="background: var(--papel);">
     <div class="container">
       <div class="afiches-header">
-        <h2 class="bitesized-headline" style="font-size: clamp(2.1rem, 4.8vw, 3.3rem); margin-bottom: 0.4rem;">
+        <h2 class="bitesized-headline" style="font-size: clamp(2rem, 4.8vw, 3.4rem); margin-bottom: 0.4rem;">
           COLECCIÓN DE AFICHES DE ROLO'S
         </h2>
         <p style="font-weight: 600;">Campaña gráfica 1970s · Tocá cualquier flyer para abrirlo en pantalla completa.</p>
@@ -631,8 +634,8 @@
 
       <div class="flyers-grid-4">
         <article class="nb-flyer-card">
-          <button type="button" class="nb-flyer-trigger" data-flyer-img="assets/img/flyer_octubre_v1_protagonista.jpg" data-flyer-title="Promo Lanzamiento Octubre: ¡Rolo's que Resuelve!" aria-label="Ampliar afiche: Promo Oficial Octubre">
-            <img src="assets/img/flyer_octubre_v1_protagonista.jpg" alt="Flyer Promo Octubre Rolo's" loading="lazy">
+          <button type="button" class="nb-flyer-trigger" data-flyer-img="assets/img/flyer_octubre_packs.jpg" data-flyer-title="Packs de Octubre: ¡Rolo's que Resuelve!" aria-label="Ampliar afiche: Promo Oficial Octubre">
+            <img src="assets/img/flyer_octubre_packs.jpg" alt="Flyer de packs de Rolo's: 1 Rolo $6.000, 3 Rolos $16.500, 5 Rolos $25.000" loading="lazy">
             <h3><i class="fas fa-tag" aria-hidden="true"></i> Promo Oficial Octubre</h3>
             <p>1x $6.000 · 3x $16.500 · 5x $25.000. Toma de pedidos Martes 20 y Miércoles 21 · Entrega Viernes 23.</p>
           </button>
@@ -713,12 +716,12 @@
   <!-- Modal Lightbox Nativo <dialog closedby="any"> -->
   <dialog id="flyerDialog" class="nb-dialog" closedby="any" aria-labelledby="dialogTitle">
     <form method="dialog" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
-      <h2 id="dialogTitle" style="font-family: var(--font-condensed); font-size: 1.35rem; text-transform: uppercase;">Flyer Rolo's</h2>
+      <h2 id="dialogTitle" style="font-family: var(--font-condensed); font-size: 1.45rem; text-transform: uppercase;">Flyer Rolo's</h2>
       <button type="submit" id="dialogCloseBtn" class="sepidy-action-btn yellow" style="padding: 0.3rem 0.7rem;" autofocus>CERRAR ✕</button>
     </form>
     <div id="dialogImgSlot"></div>
   </dialog>
 
-  <script src="assets/js/main.js?v=20261118-1"></script>
+  <script src="assets/js/main.js?v=20261208-1"></script>
 </body>
 </html>
